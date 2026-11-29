@@ -1446,22 +1446,10 @@
   "d": "AWS's AI coding environment for spec-driven development — agents that plan, write, and test code from structured requirements."
  },
  {
-  "t": "Snipd — The AI-Powered Podcast App",
-  "u": "https://www.snipd.com/",
-  "s": "Productivity Apps",
-  "d": "AI podcast app that transcribes episodes and captures highlights — turns listening into searchable, shareable notes."
- },
- {
   "t": "AI Cofounder",
   "u": "https://aicofounder.com/",
   "s": "Productivity Apps",
   "d": "AI startup partner for shaping and stress-testing business ideas — market analysis, naming, and validation before you build."
- },
- {
-  "t": "Mem — Your AI Thought Partner",
-  "u": "https://get.mem.ai/",
-  "s": "Productivity Apps",
-  "d": "AI note-taking app that organizes itself — notes connect automatically and resurface when relevant, no folders required."
  },
  {
   "t": "Lucidchart",
@@ -1650,12 +1638,6 @@
   "d": "AI-first code editor — writes, refactors, and debugs code across your whole project with frontier AI models."
  },
  {
-  "t": "Clean Email — Organize, Unsubscribe, Delete Emails Easily",
-  "u": "https://clean.email/",
-  "s": "Productivity Apps",
-  "d": "Inbox cleanup tool — bulk-organize, auto-unsubscribe, and delete thousands of emails in minutes across any provider."
- },
- {
   "t": "Rize",
   "u": "https://rize.io/",
   "s": "Productivity Apps",
@@ -1744,12 +1726,6 @@
   "u": "https://open.video/",
   "s": "Productivity Apps",
   "d": "Video hosting that lets creators own their audience beyond YouTube — email capture and direct distribution."
- },
- {
-  "t": "Amazon Quick",
-  "u": "https://aws.amazon.com/quick/",
-  "s": "Productivity Apps",
-  "d": "Amazon's AI-powered workspace for research, writing, and quick automations connected to your business data."
  },
  {
   "t": "Attio",
