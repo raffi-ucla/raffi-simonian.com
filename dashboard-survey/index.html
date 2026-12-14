@@ -20,12 +20,12 @@
 <meta name="twitter:description" content="The same people are your life and your livelihood. A short survey on the memory that runs your one network.">
 <meta name="twitter:image" content="https://raffi-simonian.com/assets/raffi.jpg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:ital,wght@0,400..700;1,400&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=v185">
+<link rel="stylesheet" href="/assets/site.css?v=v186">
 <script>window.SIGNUP_ENDPOINT="https://script.google.com/macros/s/AKfycbwzaHCGChoM6R8sI6Q4tpxUAkqR6Nd-DsqDBBAX3F5Ylp9NvBrLET5a0fTGLWp4o3AFNQ/exec";window.TURNSTILE_SITE_KEY="0x4AAAAAAFdy7jp-l1yYflY8";</script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 <style>
-.survey fieldset{border:1px solid #e3ddd2;border-radius:12px;padding:18px 20px 14px;margin:0 0 18px;background:#fff}
-.survey legend{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.02rem;padding:0 6px}
+.survey fieldset{border:1px solid #e3ddd2;border-radius:12px;padding:18px 20px 14px;margin:0 0 18px;background:#fff;min-width:0}
+.survey .qh{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.02rem;margin:0 0 8px}
 .survey .opt{display:block;padding:5px 0;font-size:.98rem}
 .survey .opt input{margin-right:9px}
 .survey .scale{display:flex;gap:16px;flex-wrap:wrap;padding:4px 0 2px}
@@ -60,7 +60,7 @@
 
 <form class="survey" id="surveyForm" novalidate>
   <fieldset>
-    <legend>1. Which best describes you?</legend>
+    <div class="qh">1. Which best describes you?</div>
     <label class="opt"><input type="radio" name="q1_role" value="Consultant / coach">Consultant / coach</label>
     <label class="opt"><input type="radio" name="q1_role" value="Solo business owner">Solo business owner</label>
     <label class="opt"><input type="radio" name="q1_role" value="Sales or business development">Sales or business development</label>
@@ -69,7 +69,7 @@
   </fieldset>
 
   <fieldset>
-    <legend>2. Where do your important conversations actually happen? Check all that apply.</legend>
+    <div class="qh">2. Where do your important conversations actually happen? Check all that apply.</div>
     <label class="opt"><input type="checkbox" name="q2_channels" value="Email">Email</label>
     <label class="opt"><input type="checkbox" name="q2_channels" value="Texts">Texts</label>
     <label class="opt"><input type="checkbox" name="q2_channels" value="WhatsApp">WhatsApp</label>
@@ -79,7 +79,7 @@
   </fieldset>
 
   <fieldset>
-    <legend>3. For the people who matter, how often do you realize you've lost track — when you last really talked, what about, or what you promised?</legend>
+    <div class="qh">3. For the people who matter, how often do you realize you've lost track — when you last really talked, what about, or what you promised?</div>
     <label class="opt"><input type="radio" name="q3_losttrack" value="Often">Often</label>
     <label class="opt"><input type="radio" name="q3_losttrack" value="Sometimes">Sometimes</label>
     <label class="opt"><input type="radio" name="q3_losttrack" value="Rarely">Rarely</label>
@@ -87,7 +87,7 @@
   </fieldset>
 
   <fieldset>
-    <legend>4. How valuable would a morning note be — who's going quiet, who's celebrating, who changed jobs, with a draft already started for you?</legend>
+    <div class="qh">4. How valuable would a morning note be — who's going quiet, who's celebrating, who changed jobs, with a draft already started for you?</div>
     <div class="scale">
       <label><input type="radio" name="q4_briefing" value="1">1</label>
       <label><input type="radio" name="q4_briefing" value="2">2</label>
@@ -99,7 +99,7 @@
   </fieldset>
 
   <fieldset>
-    <legend>5. When you promise someone something, what usually happens?</legend>
+    <div class="qh">5. When you promise someone something, what usually happens?</div>
     <label class="opt"><input type="radio" name="q5_promises" value="It goes in a task list and gets done">It goes in a task list and gets done</label>
     <label class="opt"><input type="radio" name="q5_promises" value="I rely on the email thread or memory — usually fine">I rely on the email thread or memory — usually fine</label>
     <label class="opt"><input type="radio" name="q5_promises" value="Some slip">Some slip</label>
@@ -107,7 +107,7 @@
   </fieldset>
 
   <fieldset>
-    <legend>6. How valuable if promises were spotted in your conversations automatically — yours, and the ones you're waiting on — and carried each morning until done?</legend>
+    <div class="qh">6. How valuable if promises were spotted in your conversations automatically — yours, and the ones you're waiting on — and carried each morning until done?</div>
     <div class="scale">
       <label><input type="radio" name="q6_promisevalue" value="1">1</label>
       <label><input type="radio" name="q6_promisevalue" value="2">2</label>
@@ -119,14 +119,14 @@
   </fieldset>
 
   <fieldset>
-    <legend>7. Have you ever lost a client, referral, or opportunity because you followed up too late?</legend>
+    <div class="qh">7. Have you ever lost a client, referral, or opportunity because you followed up too late?</div>
     <label class="opt"><input type="radio" name="q7_lost" value="Yes, more than once">Yes, more than once</label>
     <label class="opt"><input type="radio" name="q7_lost" value="Once">Once</label>
     <label class="opt"><input type="radio" name="q7_lost" value="No">No</label>
   </fieldset>
 
   <fieldset>
-    <legend>8. How valuable if the tool flagged the people most likely to send you work — and that you're going cold with them?</legend>
+    <div class="qh">8. How valuable if the tool flagged the people most likely to send you work — and that you're going cold with them?</div>
     <div class="scale">
       <label><input type="radio" name="q8_referralvalue" value="1">1</label>
       <label><input type="radio" name="q8_referralvalue" value="2">2</label>
@@ -138,7 +138,7 @@
   </fieldset>
 
   <fieldset>
-    <legend>9. The memory builds itself — nothing entered by hand. Would you let it read your email, texts, calendar, and LinkedIn to do that?</legend>
+    <div class="qh">9. The memory builds itself — nothing entered by hand. Would you let it read your email, texts, calendar, and LinkedIn to do that?</div>
     <label class="opt"><input type="radio" name="q9_trust" value="Yes">Yes</label>
     <label class="opt"><input type="radio" name="q9_trust" value="No">No</label>
     <label class="opt"><input type="radio" name="q9_trust" value="Depends">Depends — what I would need to trust it:</label>
@@ -146,7 +146,7 @@
   </fieldset>
 
   <fieldset>
-    <legend>10. What would you pay monthly for this?</legend>
+    <div class="qh">10. What would you pay monthly for this?</div>
     <label class="opt"><input type="radio" name="q10_pay" value="Nothing">Nothing</label>
     <label class="opt"><input type="radio" name="q10_pay" value="Under $10">Under $10</label>
     <label class="opt"><input type="radio" name="q10_pay" value="$10–20">$10–20</label>
@@ -172,7 +172,7 @@
 </div>
 <footer>
   <span>&copy; 2026 Raffi Simonian &middot; Los Angeles</span>
-  <span class="ver">v185</span>
+  <span class="ver">v186</span>
 </footer>
 <script>
 (function(){
@@ -207,6 +207,6 @@
   });
 })();
 </script>
-<script src="/assets/app.js?v=v185" defer></script>
+<script src="/assets/app.js?v=v186" defer></script>
 </body>
 </html>
