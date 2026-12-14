@@ -20,7 +20,7 @@
 <meta name="twitter:description" content="The same people are your life and your livelihood. A short survey on the memory that runs your one network.">
 <meta name="twitter:image" content="https://raffi-simonian.com/assets/raffi.jpg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:ital,wght@0,400..700;1,400&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=v187">
+<link rel="stylesheet" href="/assets/site.css?v=v188">
 <script>window.SIGNUP_ENDPOINT="https://script.google.com/macros/s/AKfycbwzaHCGChoM6R8sI6Q4tpxUAkqR6Nd-DsqDBBAX3F5Ylp9NvBrLET5a0fTGLWp4o3AFNQ/exec";window.TURNSTILE_SITE_KEY="0x4AAAAAAFdy7jp-l1yYflY8";</script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 <style>
@@ -168,6 +168,7 @@
       <h2>One quick human check</h2>
       <p>This survey is for people, not bots. Pass the check and the questions are yours.</p>
       <div id="tsBox"></div>
+      <button type="button" class="send" id="gateGo" hidden style="margin-top:14px">Continue to the survey</button>
     </div>
   </div>
   <button class="send" type="submit" id="sendBtn">Send my answers</button>
@@ -184,22 +185,26 @@
 </div>
 <footer>
   <span>&copy; 2026 Raffi Simonian &middot; Los Angeles</span>
-  <span class="ver">v187</span>
+  <span class="ver">v188</span>
 </footer>
 <script>
 (function(){
   var widgetId=null, tokenTime=0, pendingSend=false;
   var gate=document.getElementById('gateBox'), form=document.getElementById('surveyForm');
   function fresh(){ return tokenTime && (Date.now()-tokenTime)<240000; }
-  function showGate(){ gate.hidden=false; if(window.turnstile && widgetId!==null){ try{turnstile.reset(widgetId);}catch(e){} } }
+  function showGate(){ gate.hidden=false; document.getElementById('gateGo').hidden=!fresh(); if(window.turnstile && widgetId!==null){ try{turnstile.reset(widgetId);}catch(e){} } }
   window.addEventListener('load',function(){
     if(window.turnstile){
       widgetId=turnstile.render('#tsBox',{sitekey:window.TURNSTILE_SITE_KEY,
-        callback:function(){ tokenTime=Date.now(); gate.hidden=true; if(pendingSend){ pendingSend=false; form.requestSubmit(); } },
-        'expired-callback':function(){ tokenTime=0; showGate(); },
-        'error-callback':function(){ tokenTime=0; }
+        callback:function(){ tokenTime=Date.now(); document.getElementById('gateGo').hidden=false; },
+        'expired-callback':function(){ tokenTime=0; document.getElementById('gateGo').hidden=true; showGate(); },
+        'error-callback':function(){ tokenTime=0; document.getElementById('gateGo').hidden=true; }
       });
     } else { gate.hidden=true; }
+  });
+  document.getElementById('gateGo').addEventListener('click',function(){
+    gate.hidden=true;
+    if(pendingSend){ pendingSend=false; form.requestSubmit(); }
   });
   function val(name){var el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:'';}
   function vals(name){var out=[];document.querySelectorAll('input[name="'+name+'"]:checked').forEach(function(el){out.push(el.value);});return out.join(', ');}
@@ -227,6 +232,6 @@
     .catch(function(){ msg.textContent='Something went wrong and your answers were not recorded. Please try again in a moment.'; btn.disabled=false; });
   });
 })();</script>
-<script src="/assets/app.js?v=v187" defer></script>
+<script src="/assets/app.js?v=v188" defer></script>
 </body>
 </html>
