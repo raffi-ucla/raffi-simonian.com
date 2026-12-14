@@ -20,9 +20,9 @@
 <meta name="twitter:description" content="The same people are your life and your livelihood. A short survey on the memory that runs your one network.">
 <meta name="twitter:image" content="https://raffi-simonian.com/assets/raffi.jpg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:ital,wght@0,400..700;1,400&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=v189">
-<script>window.SIGNUP_ENDPOINT="https://script.google.com/macros/s/AKfycbwzaHCGChoM6R8sI6Q4tpxUAkqR6Nd-DsqDBBAX3F5Ylp9NvBrLET5a0fTGLWp4o3AFNQ/exec";window.TURNSTILE_SITE_KEY="0x4AAAAAAFdy7jp-l1yYflY8";</script>
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+<link rel="stylesheet" href="/assets/site.css?v=v190">
+<script>window.SIGNUP_ENDPOINT="https://script.google.com/macros/s/AKfycbwzaHCGChoM6R8sI6Q4tpxUAkqR6Nd-DsqDBBAX3F5Ylp9NvBrLET5a0fTGLWp4o3AFNQ/exec";window.RECAPTCHA_SITE_KEY="6LcM2EcuAAAAAFQj3Buin6UTdfRYGjM4HccNSaJP";</script>
+<script src="https://www.google.com/recaptcha/api.js?render=explicit" async defer></script>
 <style>
 .survey fieldset{border:1px solid #e3ddd2;border-radius:12px;padding:18px 20px 14px;margin:0 0 18px;background:#fff;min-width:0}
 .survey .qh{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.02rem;margin:0 0 8px}
@@ -185,17 +185,17 @@
 </div>
 <footer>
   <span>&copy; 2026 Raffi Simonian &middot; Los Angeles</span>
-  <span class="ver">v189</span>
+  <span class="ver">v190</span>
 </footer>
 <script>
 (function(){
   var widgetId=null, tokenTime=0, pendingSend=false;
   var gate=document.getElementById('gateBox'), form=document.getElementById('surveyForm');
-  function fresh(){ return tokenTime && (Date.now()-tokenTime)<240000; }
-  function showGate(){ gate.hidden=false; document.getElementById('gateGo').hidden=!fresh(); if(window.turnstile && widgetId!==null){ try{turnstile.reset(widgetId);}catch(e){} } }
+  function fresh(){ return tokenTime && (Date.now()-tokenTime)<100000; }
+  function showGate(){ gate.hidden=false; document.getElementById('gateGo').hidden=!fresh(); if(window.grecaptcha && widgetId!==null){ try{grecaptcha.reset(widgetId);}catch(e){} } }
   window.addEventListener('load',function(){
-    if(window.turnstile){
-      widgetId=turnstile.render('#tsBox',{sitekey:window.TURNSTILE_SITE_KEY,
+    if(window.grecaptcha){
+      widgetId=grecaptcha.render('tsBox',{sitekey:window.RECAPTCHA_SITE_KEY,
         callback:function(){ tokenTime=Date.now(); document.getElementById('gateGo').hidden=false; },
         'expired-callback':function(){ tokenTime=0; document.getElementById('gateGo').hidden=true; showGate(); },
         'error-callback':function(){ tokenTime=0; document.getElementById('gateGo').hidden=true; }
@@ -212,7 +212,7 @@
     ev.preventDefault();
     var msg=document.getElementById('formMsg'), btn=document.getElementById('sendBtn');
     var token='';
-    if(window.turnstile && widgetId!==null){ token=turnstile.getResponse(widgetId)||''; }
+    if(window.grecaptcha && widgetId!==null){ token=grecaptcha.getResponse(widgetId)||''; }
     if(!token || !fresh()){ pendingSend=true; msg.textContent='One quick human check, then your answers send.'; showGate(); return; }
     var answers={
       q1_role:val('q1_role'), q2_channels:vals('q2_channels'), q3_losttrack:val('q3_losttrack'),
@@ -222,7 +222,7 @@
       q10_pay:val('q10_pay'), q10_email:(document.querySelector('input[name="q10_email"]')||{}).value||''
     };
     btn.disabled=true; msg.textContent='Sending\u2026';
-    fetch(window.SIGNUP_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({action:'survey',answers:answers,botcheck:(document.querySelector('input[name="botcheck"]')||{}).value||'','cf-turnstile-response':token})})
+    fetch(window.SIGNUP_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({action:'survey',answers:answers,botcheck:(document.querySelector('input[name="botcheck"]')||{}).value||'','g-recaptcha-response':token})})
     .then(function(r){return r.json();})
     .then(function(j){
       if(j && j.ok){ form.hidden=true; document.getElementById('thanksBox').hidden=false; window.scrollTo(0,0); }
@@ -232,6 +232,6 @@
     .catch(function(){ msg.textContent='Something went wrong and your answers were not recorded. Please try again in a moment.'; btn.disabled=false; });
   });
 })();</script>
-<script src="/assets/app.js?v=v189" defer></script>
+<script src="/assets/app.js?v=v190" defer></script>
 </body>
 </html>
