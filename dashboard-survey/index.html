@@ -20,7 +20,7 @@
 <meta name="twitter:description" content="The same people are your life and your livelihood. A short survey on the memory that runs your one network.">
 <meta name="twitter:image" content="https://raffi-simonian.com/assets/raffi.jpg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:ital,wght@0,400..700;1,400&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=v186">
+<link rel="stylesheet" href="/assets/site.css?v=v187">
 <script>window.SIGNUP_ENDPOINT="https://script.google.com/macros/s/AKfycbwzaHCGChoM6R8sI6Q4tpxUAkqR6Nd-DsqDBBAX3F5Ylp9NvBrLET5a0fTGLWp4o3AFNQ/exec";window.TURNSTILE_SITE_KEY="0x4AAAAAAFdy7jp-l1yYflY8";</script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 <style>
@@ -37,6 +37,12 @@
 .survey .msg{margin-top:14px;font-weight:600}
 .survey .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .survey .note{color:#6b655a;font-size:.92rem}
+.survey .gate{position:fixed;inset:0;background:rgba(38,32,24,.55);display:flex;align-items:center;justify-content:center;z-index:60;padding:18px}
+.survey .gate[hidden]{display:none}
+.survey .gatecard{background:#fff;border-radius:14px;padding:26px 28px;max-width:420px;width:100%;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.25)}
+.survey .gatecard h2{margin:0 0 8px;font-size:1.25rem}
+.survey .gatecard p{margin:0 0 16px;color:#6b655a}
+.survey .gatecard #tsBox{display:flex;justify-content:center;min-height:70px}
 </style>
 </head>
 <body>
@@ -157,7 +163,13 @@
   </fieldset>
 
   <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
-  <div id="tsBox" style="margin:6px 0 16px"></div>
+  <div class="gate" id="gateBox">
+    <div class="gatecard">
+      <h2>One quick human check</h2>
+      <p>This survey is for people, not bots. Pass the check and the questions are yours.</p>
+      <div id="tsBox"></div>
+    </div>
+  </div>
   <button class="send" type="submit" id="sendBtn">Send my answers</button>
   <p class="msg" id="formMsg" role="status"></p>
 </form>
@@ -172,22 +184,31 @@
 </div>
 <footer>
   <span>&copy; 2026 Raffi Simonian &middot; Los Angeles</span>
-  <span class="ver">v186</span>
+  <span class="ver">v187</span>
 </footer>
 <script>
 (function(){
-  var widgetId=null;
+  var widgetId=null, tokenTime=0, pendingSend=false;
+  var gate=document.getElementById('gateBox'), form=document.getElementById('surveyForm');
+  function fresh(){ return tokenTime && (Date.now()-tokenTime)<240000; }
+  function showGate(){ gate.hidden=false; if(window.turnstile && widgetId!==null){ try{turnstile.reset(widgetId);}catch(e){} } }
   window.addEventListener('load',function(){
-    if(window.turnstile){ widgetId=turnstile.render('#tsBox',{sitekey:window.TURNSTILE_SITE_KEY}); }
+    if(window.turnstile){
+      widgetId=turnstile.render('#tsBox',{sitekey:window.TURNSTILE_SITE_KEY,
+        callback:function(){ tokenTime=Date.now(); gate.hidden=true; if(pendingSend){ pendingSend=false; form.requestSubmit(); } },
+        'expired-callback':function(){ tokenTime=0; showGate(); },
+        'error-callback':function(){ tokenTime=0; }
+      });
+    } else { gate.hidden=true; }
   });
   function val(name){var el=document.querySelector('input[name="'+name+'"]:checked');return el?el.value:'';}
   function vals(name){var out=[];document.querySelectorAll('input[name="'+name+'"]:checked').forEach(function(el){out.push(el.value);});return out.join(', ');}
-  document.getElementById('surveyForm').addEventListener('submit',function(ev){
+  form.addEventListener('submit',function(ev){
     ev.preventDefault();
     var msg=document.getElementById('formMsg'), btn=document.getElementById('sendBtn');
     var token='';
     if(window.turnstile && widgetId!==null){ token=turnstile.getResponse(widgetId)||''; }
-    if(!token){ msg.textContent='Please complete the human check above, then send again.'; return; }
+    if(!token || !fresh()){ pendingSend=true; msg.textContent='One quick human check, then your answers send.'; showGate(); return; }
     var answers={
       q1_role:val('q1_role'), q2_channels:vals('q2_channels'), q3_losttrack:val('q3_losttrack'),
       q4_briefing:val('q4_briefing'), q5_promises:val('q5_promises'), q6_promisevalue:val('q6_promisevalue'),
@@ -195,18 +216,17 @@
       q9_trust_note:(document.querySelector('input[name="q9_trust_note"]')||{}).value||'',
       q10_pay:val('q10_pay'), q10_email:(document.querySelector('input[name="q10_email"]')||{}).value||''
     };
-    btn.disabled=true; msg.textContent='Sending…';
+    btn.disabled=true; msg.textContent='Sending\u2026';
     fetch(window.SIGNUP_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({action:'survey',answers:answers,botcheck:(document.querySelector('input[name="botcheck"]')||{}).value||'','cf-turnstile-response':token})})
     .then(function(r){return r.json();})
     .then(function(j){
-      if(j && j.ok){ document.getElementById('surveyForm').hidden=true; document.getElementById('thanksBox').hidden=false; window.scrollTo(0,0); }
-      else if(j && j.error==='captcha'){ msg.textContent='The human check did not pass — please try it again.'; if(window.turnstile&&widgetId!==null){turnstile.reset(widgetId);} btn.disabled=false; }
+      if(j && j.ok){ form.hidden=true; document.getElementById('thanksBox').hidden=false; window.scrollTo(0,0); }
+      else if(j && j.error==='captcha'){ tokenTime=0; pendingSend=true; msg.textContent='The human check did not pass \u2014 one more try.'; showGate(); btn.disabled=false; }
       else { msg.textContent='Something went wrong and your answers were not recorded. Please try again in a moment.'; btn.disabled=false; }
     })
     .catch(function(){ msg.textContent='Something went wrong and your answers were not recorded. Please try again in a moment.'; btn.disabled=false; });
   });
-})();
-</script>
-<script src="/assets/app.js?v=v186" defer></script>
+})();</script>
+<script src="/assets/app.js?v=v187" defer></script>
 </body>
 </html>
