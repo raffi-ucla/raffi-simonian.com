@@ -1572,12 +1572,6 @@
   "d": "An AI-powered, lightweight CRM built around relationships — enriches contacts automatically and drafts outreach with AI."
  },
  {
-  "t": "Glasp",
-  "u": "https://glasp.co/",
-  "s": "Productivity Apps",
-  "d": "Social web highlighter — save and share highlights from articles and videos, and see what other readers found valuable."
- },
- {
   "t": "Async — Where Video, Sound, and Voice Connect",
   "u": "https://async.com/",
   "s": "Productivity Apps",
@@ -1798,6 +1792,12 @@
   "u": "https://openrouter.ai/",
   "s": "Productivity Apps",
   "d": "Unified API gateway that gives you access to hundreds of AI models from many providers through a single endpoint and account."
+ },
+ {
+  "t": "Muse — Your Personal AI Agent",
+  "u": "https://muse.ai/",
+  "s": "Productivity Apps",
+  "d": "Personal AI agent that takes on a goal or an everyday task and handles the rest, from finances and health to shopping."
  },
  {
   "t": "NVIDIA Email Signup",
