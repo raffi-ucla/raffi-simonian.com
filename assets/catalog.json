@@ -1814,7 +1814,7 @@
  {
   "t": "Ask McKinsey",
   "u": "https://www.mckinsey.com/features/ask-mckinsey",
-  "s": "Newsletters & Reading",
+  "s": "Career Development / Learning Platforms",
   "d": "McKinsey's AI-powered Q&A over its own research."
  },
  {
@@ -1894,12 +1894,6 @@
   "u": "https://artandbiz.substack.com/",
   "s": "Newsletters & Reading",
   "d": "Nicolas Cole on the art and business of writing online."
- },
- {
-  "t": "USAFacts — Accessible Government Data and Statistics",
-  "u": "https://usafacts.org/",
-  "s": "Newsletters & Reading",
-  "d": "Government data and statistics made accessible."
  },
  {
   "t": "Medium",
@@ -2052,12 +2046,6 @@
   "d": "Global management consulting insights."
  },
  {
-  "t": "National Association of REALTORS",
-  "u": "https://www.nar.realtor/",
-  "s": "Newsletters & Reading",
-  "d": "News and data for realtors."
- },
- {
   "t": "About Amazon",
   "u": "https://www.aboutamazon.com",
   "s": "Newsletters & Reading",
@@ -2068,12 +2056,6 @@
   "u": "https://www.creatorspotlight.com/",
   "s": "Newsletters & Reading",
   "d": "A newsletter spotlighting creators and how they work."
- },
- {
-  "t": "National Geographic",
-  "u": "https://www.nationalgeographic.com/",
-  "s": "Newsletters & Reading",
-  "d": "Science, exploration, and photography."
  },
  {
   "t": "NVIDIA Developer",
@@ -2170,5 +2152,17 @@
   "u": "https://www.caseatduke.org/",
   "s": "Entrepreneurship / Founder Essentials",
   "d": "Duke Fuqua's Center for the Advancement of Social Entrepreneurship, supporting social entrepreneurs and impact ventures."
+ },
+ {
+  "t": "PMI Infinity",
+  "u": "https://www.pmi.org/infinity",
+  "s": "Career Development / Learning Platforms",
+  "d": "PMI's AI personal assistant for project professionals, built to help with daily project management needs."
+ },
+ {
+  "t": "Agentic AI Learning Path for Developer",
+  "u": "https://developer.nvidia.com/topics/ai/agentic-ai-learning-path/",
+  "s": "Career Development / Learning Platforms",
+  "d": "NVIDIA learning path with 6 hands-on modules on building, evaluating, customizing, and securing AI agents."
  }
 ]
