@@ -138,12 +138,6 @@
   "d": "PMI's Global Project Management Talent Gap report: the world has nearly 40 million project professionals today and could need up to 30 million more by 2035, with the gap growing faster than the global economy. Breaks down demand by region and industry and makes the case for reskilling into project management — a powerful incentive for students and career changers considering PM as a career."
  },
  {
-  "t": "Project Manager's Salary Survey (14th ed.)",
-  "u": "https://raffi-simonian.com/files/project-manager-s-salary-survey-14th-ed.pdf",
-  "s": "Career Development / Career Paths",
-  "d": "PMI's 'Earning Power' Project Management Salary Survey (14th edition, 2025): self-reported compensation data for project managers across countries, experience levels, industries, and certifications, showing PM as a resilient, well-compensated career even amid inflation and AI-driven change, with a measurable salary premium for PMP certification. The go-to reference for salary benchmarking and negotiation in project management."
- },
- {
   "t": "The Labor Market for Recent College Graduates — NY Fed",
   "u": "https://www.newyorkfed.org/research/college-labor-market",
   "s": "Students / Early-Career Guidance",
@@ -244,12 +238,6 @@
   "u": "https://acumenacademy.org/courseCatalog/",
   "s": "Career Development / Learning Platforms",
   "d": "Free and low-cost courses on social innovation, leadership, and human-centered design from Acumen Academy."
- },
- {
-  "t": "ProjectManagement.com",
-  "u": "https://www.projectmanagement.com/",
-  "s": "Career Development / Learning Platforms",
-  "d": "PMI's community site for project managers — articles, templates, webinars, and free PDUs for certification holders."
  },
  {
   "t": "10 AI Terms Explained to Take You from Confused to Confident",
@@ -1332,12 +1320,6 @@
   "d": "Google Cloud's free tier — always-free services plus $300 in credits for new users to learn cloud computing hands-on."
  },
  {
-  "t": "Jira (Free Plan)",
-  "u": "https://www.atlassian.com/software/jira/pricing",
-  "s": "Students / Free Apps for Students",
-  "d": "The industry-standard agile project tracker — sprints, backlogs, and issue tracking, free for small teams and worth knowing before your first tech job."
- },
- {
   "t": "Lucidchart for Education",
   "u": "https://lucidforeducation.com/design",
   "s": "Students / Free Apps for Students",
@@ -1404,388 +1386,136 @@
   "d": "Student offer granting free access to Glasp's web highlighting and knowledge-sharing tools."
  },
  {
-  "t": "Grantable",
-  "u": "https://grantable.co/",
-  "s": "Productivity Apps",
-  "d": "AI grant-writing assistant that drafts proposals from your past applications — built for nonprofits and grant-funded teams."
+  "t": "The Scrum Guide",
+  "u": "https://scrumguides.org/scrum-guide.html",
+  "s": "Project Management",
+  "d": "The official Scrum Guide by its creators, Schwaber and Sutherland — the whole framework in 13 pages."
  },
  {
-  "t": "Mentimeter for Education",
-  "u": "https://www.mentimeter.com/education",
-  "s": "Productivity Apps",
-  "d": "Interactive presentation platform for live polling, quizzes, and word clouds — turns lectures and workshops into real-time conversations."
+  "t": "Manifesto for Agile Software Development",
+  "u": "https://agilemanifesto.org/",
+  "s": "Project Management",
+  "d": "The original 2001 manifesto and its 12 principles — the source document every agile method traces back to."
  },
  {
-  "t": "Cornerstone — Immersive Learning Platform",
-  "u": "https://www.cornerstoneondemand.com/platform/immersive-learning/",
-  "s": "Productivity Apps",
-  "d": "Enterprise learning platform with immersive VR training — courses, compliance, and skills development at organizational scale."
+  "t": "Atlassian Team Playbook",
+  "u": "https://www.atlassian.com/team-playbook",
+  "s": "Project Management",
+  "d": "Free, ready-to-run team plays — premortems, DACI decision-making, project posters, roles & responsibilities — with step-by-step facilitation guides."
  },
  {
-  "t": "Bodyswaps — VR Soft Skills Training",
-  "u": "https://bodyswaps.co/",
-  "s": "Productivity Apps",
-  "d": "VR soft-skills training with AI feedback — practice interviews, difficult conversations, and leadership scenarios in simulation."
+  "t": "Atlassian Agile Guides",
+  "u": "https://www.atlassian.com/agile",
+  "s": "Project Management",
+  "d": "Practical guides to scrum, kanban, roadmaps, and retrospectives, written for working teams rather than exam candidates."
  },
  {
-  "t": "Wonda — AI Conversation Simulation",
-  "u": "https://www.wonda.pro/",
-  "s": "Productivity Apps",
-  "d": "AI conversation-simulation platform for healthcare and professional training — roleplay patient and client scenarios with lifelike AI characters."
+  "t": "PMBOK Guide & Standards",
+  "u": "https://www.pmi.org/pmbok-guide-standards",
+  "s": "Project Management",
+  "d": "PMI's standards hub: the PMBOK Guide and the practice standards behind the PMP."
  },
  {
-  "t": "Kiro",
-  "u": "https://kiro.dev/",
-  "s": "Productivity Apps",
-  "d": "AWS's AI coding environment for spec-driven development — agents that plan, write, and test code from structured requirements."
+  "t": "PMI Infinity",
+  "u": "https://www.pmi.org/infinity",
+  "s": "Project Management",
+  "d": "PMI's AI personal assistant for project professionals, built to help with daily project management needs."
  },
  {
-  "t": "AI Cofounder",
-  "u": "https://aicofounder.com/",
-  "s": "Productivity Apps",
-  "d": "AI startup partner for shaping and stress-testing business ideas — market analysis, naming, and validation before you build."
+  "t": "ProjectManagement.com",
+  "u": "https://www.projectmanagement.com/",
+  "s": "Project Management",
+  "d": "PMI's community site for project managers — articles, templates, webinars, and free PDUs for certification holders."
  },
  {
-  "t": "Lucidchart",
-  "u": "https://www.lucidchart.com/pages",
-  "s": "Productivity Apps",
-  "d": "Collaborative diagramming for flowcharts, org charts, and process maps — with AI-assisted diagram generation and real-time co-editing."
+  "t": "Smartsheet Project Management Templates",
+  "u": "https://www.smartsheet.com/project-management-templates",
+  "s": "Project Management",
+  "d": "Free downloadable templates — project charter, WBS, risk register, status report, project plan — in Excel and Sheets formats."
  },
  {
-  "t": "LastPass",
-  "u": "https://www.lastpass.com/",
-  "s": "Productivity Apps",
-  "d": "Password manager with autofill, secure sharing, single sign-on, and multi-factor authentication for individuals and teams."
+  "t": "Jira Templates",
+  "u": "https://www.atlassian.com/software/jira/templates",
+  "s": "Project Management",
+  "d": "Ready-made project templates for common project types, usable as structure even if your team isn't on Jira."
  },
  {
-  "t": "monday.com",
-  "u": "https://monday.com/",
-  "s": "Productivity Apps",
-  "d": "Work-management platform for projects, tasks, and workflows — boards, automations, dashboards, and a CRM product for sales teams."
+  "t": "Asana Templates",
+  "u": "https://asana.com/templates",
+  "s": "Project Management",
+  "d": "A large library of project-plan and workflow templates, browsable by team and use case."
  },
  {
-  "t": "Softr",
-  "u": "https://www.softr.io/",
-  "s": "Productivity Apps",
-  "d": "No-code app builder — turn Airtable or Google Sheets data into client portals, internal tools, and member sites."
+  "t": "Miro Templates",
+  "u": "https://miro.com/templates",
+  "s": "Project Management",
+  "d": "Visual templates for retrospectives, roadmapping, project planning, and stakeholder mapping."
  },
  {
-  "t": "Lovable",
-  "u": "https://lovable.dev/",
-  "s": "Productivity Apps",
-  "d": "AI app builder — describe what you want in plain English and it generates a working full-stack web app you can edit and ship."
+  "t": "The Digital Project Manager",
+  "u": "https://thedigitalprojectmanager.com/",
+  "s": "Project Management",
+  "d": "Guides, templates, and checklists written by practicing project managers — strong on delivery, stakeholders, and the messy middle of projects."
  },
  {
-  "t": "Lindy — The Ultimate AI Executive Assistant",
-  "u": "https://www.lindy.ai/",
-  "s": "Productivity Apps",
-  "d": "No-code AI agent builder — create AI assistants that handle email triage, scheduling, CRM updates, and recurring workflows."
+  "t": "PMI Thought Leadership",
+  "u": "https://www.pmi.org/learning/thought-leadership",
+  "s": "Project Management",
+  "d": "PMI's research series, including the annual Pulse of the Profession — the data on where project work is heading."
  },
  {
-  "t": "Gumloop — AI Automation Framework",
-  "u": "https://www.gumloop.com/",
-  "s": "Productivity Apps",
-  "d": "Drag-and-drop AI workflow automation — chain scrapers, LLM steps, and app integrations into no-code pipelines."
+  "t": "HBR — Project Management",
+  "u": "https://hbr.org/topic/subject/project-management",
+  "s": "Project Management",
+  "d": "Harvard Business Review's project management topic page — research-backed articles on delivery, teams, and portfolios."
  },
  {
-  "t": "Fabric — The AI Workspace That Thinks With You",
-  "u": "https://fabric.so/",
-  "s": "Productivity Apps",
-  "d": "AI workspace that unifies notes, files, and bookmarks — semantic search and an AI assistant across everything you save."
- },
- {
-  "t": "Granola",
-  "u": "https://www.granola.ai/",
-  "s": "Productivity Apps",
-  "d": "AI meeting notepad — transcribes calls, blends in your own typed notes, and produces polished summaries and action items."
- },
- {
-  "t": "Thunkable — No-Code App Builder",
-  "u": "https://thunkable.com/",
-  "s": "Productivity Apps",
-  "d": "No-code mobile app builder — drag-and-drop native iOS and Android apps, popular for student and classroom projects."
- },
- {
-  "t": "Replit — Build Apps and Sites with AI",
-  "u": "https://replit.com/",
-  "s": "Productivity Apps",
-  "d": "Browser-based coding platform with an AI agent that builds and deploys full apps — from prompt to live site without local setup."
- },
- {
-  "t": "Stitch — Design with AI",
-  "u": "https://stitch.withgoogle.com/",
-  "s": "Productivity Apps",
-  "d": "Google's AI UI design tool — generates mobile and web interface designs from text prompts, exportable to Figma."
- },
- {
-  "t": "Google AI Studio",
-  "u": "https://aistudio.google.com/welcome",
-  "s": "Productivity Apps",
-  "d": "Google's free playground for the Gemini models — prototype prompts, tune parameters, and get API keys for AI projects."
- },
- {
-  "t": "Google NotebookLM",
-  "u": "https://notebooklm.google/",
-  "s": "Productivity Apps",
-  "d": "Google's AI research assistant grounded in your own documents — upload sources, ask questions, and generate summaries and audio overviews."
- },
- {
-  "t": "Gamma",
-  "u": "https://gamma.app/",
-  "s": "Productivity Apps",
-  "d": "AI presentation and document generator — turns an outline into designed slide decks, docs, and simple websites in minutes."
- },
- {
-  "t": "B12",
-  "u": "https://b12.io/",
-  "s": "Productivity Apps",
-  "d": "AI website builder for service businesses — generates a professional site with scheduling, payments, and client intake built in."
- },
- {
-  "t": "Tenorshare AI Diagrimo — Free AI Diagram Generator",
-  "u": "https://www.tenorshare.ai/diagrimo.html",
-  "s": "Productivity Apps",
-  "d": "Free AI diagram generator — creates flowcharts, mind maps, and process diagrams from text descriptions."
- },
- {
-  "t": "beehiiv",
-  "u": "https://www.beehiiv.com/",
-  "s": "Productivity Apps",
-  "d": "Newsletter platform built for growth — publishing, referral programs, paid subscriptions, and ad network monetization."
- },
- {
-  "t": "folk",
-  "u": "https://www.folk.app/",
-  "s": "Productivity Apps",
-  "d": "An AI-powered, lightweight CRM built around relationships — enriches contacts automatically and drafts outreach with AI."
- },
- {
-  "t": "Async — Where Video, Sound, and Voice Connect",
-  "u": "https://async.com/",
-  "s": "Productivity Apps",
-  "d": "Voice-and-video messaging workspace — record and share async updates so teams communicate without scheduling meetings."
- },
- {
-  "t": "Notion",
-  "u": "https://www.notion.com/",
-  "s": "Productivity Apps",
-  "d": "All-in-one workspace for notes, docs, wikis, projects, and databases — with Notion AI for writing, search, and Q&A across your workspace. Free for students."
- },
- {
-  "t": "Figma Make",
-  "u": "https://www.figma.com/make/",
-  "s": "Productivity Apps",
-  "d": "Figma's AI prototyping tool — turn text prompts into working interactive prototypes and UI designs inside Figma."
- },
- {
-  "t": "Google Trends",
-  "u": "https://trends.google.com/home",
-  "s": "Productivity Apps",
-  "d": "Free tool showing what the world searches for — compare topics over time and by region for market and content research."
- },
- {
-  "t": "Durable — AI Business Builder",
-  "u": "https://durable.com/",
-  "s": "Productivity Apps",
-  "d": "AI website builder that generates a complete small-business site — copy, images, contact forms — in under a minute."
- },
- {
-  "t": "PartyRock — AWS",
-  "u": "https://partyrock.aws/",
-  "s": "Productivity Apps",
-  "d": "AWS's free, no-code playground for building shareable AI apps — great first project for learning generative AI."
- },
- {
-  "t": "Gumroad — Earn Your First Dollar Online",
-  "u": "https://gumroad.com/",
-  "s": "Productivity Apps",
-  "d": "Sell digital products directly to your audience — ebooks, courses, templates — with simple checkout and no monthly fee."
- },
- {
-  "t": "Forio",
-  "u": "https://forio.com/",
-  "s": "Productivity Apps",
-  "d": "Simulation platform for teaching business decision-making — run classroom simulations in strategy, finance, and operations."
- },
- {
-  "t": "n8n — AI Workflow Automation Platform",
-  "u": "https://n8n.io/",
-  "s": "Productivity Apps",
-  "d": "Open-source workflow automation with AI agent nodes — self-hostable alternative to Zapier for connecting apps and APIs."
- },
- {
-  "t": "Luma",
-  "u": "https://luma.com/",
-  "s": "Productivity Apps",
-  "d": "Event platform for beautiful registration pages, invites, reminders, and guest management — free for most events."
- },
- {
-  "t": "Cursor — AI Coding Agent",
-  "u": "https://cursor.com/home",
-  "s": "Productivity Apps",
-  "d": "AI-first code editor — writes, refactors, and debugs code across your whole project with frontier AI models."
- },
- {
-  "t": "Rize",
-  "u": "https://rize.io/",
-  "s": "Productivity Apps",
-  "d": "Automatic AI time tracker — categorizes how you spend computer time and coaches better focus habits."
- },
- {
-  "t": "Perplexity",
-  "u": "https://www.perplexity.ai/",
-  "s": "Productivity Apps",
-  "d": "AI answer engine that searches the web and answers with cited sources — a research-grade alternative to traditional search."
- },
- {
-  "t": "Motion — The AI-Powered SuperApp for Work",
-  "u": "https://www.usemotion.com/",
-  "s": "Productivity Apps",
-  "d": "AI calendar and project manager — automatically schedules your tasks into your day and replans when things change."
- },
- {
-  "t": "Trupeer",
-  "u": "https://www.trupeer.ai/",
-  "s": "Productivity Apps",
-  "d": "AI documentation tool — turns a rough screen recording into polished product videos and step-by-step written guides."
- },
- {
-  "t": "Irys One — The Unified Legal AI Platform",
-  "u": "https://www.irys.ai/",
-  "s": "Productivity Apps",
-  "d": "AI platform for legal work — drafting, review, and research workflows for legal teams and professionals."
- },
- {
-  "t": "Membership.io",
-  "u": "https://membership.io/",
-  "s": "Productivity Apps",
-  "d": "Platform for running membership businesses — courses, communities, and content behind one subscription paywall."
- },
- {
-  "t": "html.to.design — div RIOTS",
-  "u": "https://divriots.com/blog/introducing-html-to-design/",
-  "s": "Productivity Apps",
-  "d": "Figma plugin that imports any live website as editable design layers — reverse-engineer UI for redesigns and inspiration."
- },
- {
-  "t": "revid.ai",
-  "u": "https://www.revid.ai/",
-  "s": "Productivity Apps",
-  "d": "AI short-form video generator — creates TikTok, Reels, and Shorts clips from scripts, articles, or existing footage."
- },
- {
-  "t": "Nano Banana Pro for Wireframing",
-  "u": "https://uxplanet.org/nano-banana-pro-for-wireframing-12d5e6d47f1f",
-  "s": "Productivity Apps",
-  "d": "Using Nano Banana Pro for fast wireframing."
- },
- {
-  "t": "Biteable — Online Video Maker",
-  "u": "https://biteable.com/",
-  "s": "Productivity Apps",
-  "d": "Simple online video maker with templates — explainer videos, ads, and social clips without editing skills."
- },
- {
-  "t": "iStock",
-  "u": "https://www.istockphoto.com/",
-  "s": "Productivity Apps",
-  "d": "Royalty-free stock photos, illustrations, and video from Getty Images — searchable by style and license."
- },
- {
-  "t": "Pexels",
-  "u": "https://www.pexels.com/",
-  "s": "Productivity Apps",
-  "d": "Free stock photos and videos from creators — no attribution required, usable in commercial projects."
- },
- {
-  "t": "The Noun Project",
-  "u": "https://thenounproject.com/",
-  "s": "Productivity Apps",
-  "d": "Over five million icons and symbols — consistent, professional iconography for slides, sites, and apps."
- },
- {
-  "t": "SlideBazaar — Presentation Templates",
-  "u": "https://slidebazaar.com/",
-  "s": "Productivity Apps",
-  "d": "Downloadable presentation templates for PowerPoint, Keynote, and Google Slides — free and premium business decks."
- },
- {
-  "t": "Open.Video — Own Your YouTube Audience",
-  "u": "https://open.video/",
-  "s": "Productivity Apps",
-  "d": "Video hosting that lets creators own their audience beyond YouTube — email capture and direct distribution."
- },
- {
-  "t": "Attio",
-  "u": "https://attio.com/",
-  "s": "Productivity Apps",
-  "d": "AI-native CRM that builds itself from your email and calendar — automatic contact enrichment, pipelines, and relationship intelligence. A modern CRM for startups and small teams."
- },
- {
-  "t": "Superhuman — Docs, Mail, and AI That Work Everywhere",
-  "u": "https://superhuman.com/",
-  "s": "Productivity Apps",
-  "d": "The fastest email client, now a full AI productivity suite — AI-drafted replies, docs, and inbox triage for professionals."
- },
- {
-  "t": "Airtable — Enterprise-Ready AI Workflows, Apps & Agents",
-  "u": "https://www.airtable.com/",
-  "s": "Productivity Apps",
-  "d": "Part spreadsheet, part database — build custom CRMs, trackers, and internal apps, now with AI agents and workflow automation."
- },
- {
-  "t": "Zapier — Automate AI Workflows, Agents, and Apps",
-  "u": "https://zapier.com/",
-  "s": "Productivity Apps",
-  "d": "The largest app-to-app automation platform — connect 7,000+ tools (CRMs, email, spreadsheets, and more) and add AI steps, agents, and chatbots without code."
- },
- {
-  "t": "Framer",
-  "u": "https://www.framer.com/",
-  "s": "Productivity Apps",
-  "d": "Design and publish professional, responsive websites visually — with AI skills that keep pages on-brand. A favorite for landing pages and marketing sites."
- },
- {
-  "t": "ChatGPT",
-  "u": "https://openai.com/blog/chatgpt/",
-  "s": "Productivity Apps",
-  "d": "OpenAI's conversational AI — drafting, brainstorming, research, data analysis, and custom GPTs for everyday work."
- },
- {
-  "t": "Wispr Flow — Voice to Text Dictation & AI Notetaker",
-  "u": "https://wisprflow.ai/",
-  "s": "Productivity Apps",
-  "d": "Voice-to-text dictation that works in any app — speak naturally and get clean, formatted text, plus an AI notetaker."
- },
- {
-  "t": "Google Labs Pomelli",
-  "u": "https://labs.google.com/u/0/pomelli/onboarding",
-  "s": "Productivity Apps",
-  "d": "Google Labs’ AI marketing experiment — reads your website, builds a brand profile, and generates on-brand campaign content."
- },
- {
-  "t": "Google Flow — AI Creative Studio",
-  "u": "https://flow.google.com/",
-  "s": "Productivity Apps",
-  "d": "Google’s AI filmmaking studio built on Veo — generate video scenes from text, extend shots, and direct with prompts."
+  "t": "Project Manager's Salary Survey (14th ed.)",
+  "u": "https://raffi-simonian.com/files/project-manager-s-salary-survey-14th-ed.pdf",
+  "s": "Project Management",
+  "d": "PMI's 'Earning Power' Project Management Salary Survey (14th edition, 2025): self-reported compensation data for project managers across countries, experience levels, industries, and certifications, showing PM as a resilient, well-compensated career even amid inflation and AI-driven change, with a measurable salary premium for PMP certification. The go-to reference for salary benchmarking and negotiation in project management."
  },
  {
   "t": "ClickUp",
   "u": "https://clickup.com/",
-  "s": "Productivity Apps",
+  "s": "Project Management",
   "d": "All-in-one productivity platform bringing tasks, docs, and AI together in one workspace."
  },
  {
-  "t": "OpenRouter",
-  "u": "https://openrouter.ai/",
-  "s": "Productivity Apps",
-  "d": "Unified API gateway that gives you access to hundreds of AI models from many providers through a single endpoint and account."
+  "t": "monday.com",
+  "u": "https://monday.com/",
+  "s": "Project Management",
+  "d": "Work-management platform for projects, tasks, and workflows — boards, automations, dashboards, and a CRM product for sales teams."
  },
  {
-  "t": "Muse — Your Personal AI Agent",
-  "u": "https://muse.ai/",
-  "s": "Productivity Apps",
-  "d": "Personal AI agent that takes on a goal or an everyday task and handles the rest, from finances and health to shopping."
+  "t": "Motion — The AI-Powered SuperApp for Work",
+  "u": "https://www.usemotion.com/",
+  "s": "Project Management",
+  "d": "AI calendar and project manager — automatically schedules your tasks into your day and replans when things change."
+ },
+ {
+  "t": "Notion",
+  "u": "https://www.notion.com/",
+  "s": "Project Management",
+  "d": "All-in-one workspace for notes, docs, wikis, projects, and databases — with Notion AI for writing, search, and Q&A across your workspace. Free for students."
+ },
+ {
+  "t": "Airtable — Enterprise-Ready AI Workflows, Apps & Agents",
+  "u": "https://www.airtable.com/",
+  "s": "Project Management",
+  "d": "Part spreadsheet, part database — build custom CRMs, trackers, and internal apps, now with AI agents and workflow automation."
+ },
+ {
+  "t": "Lucidchart",
+  "u": "https://www.lucidchart.com/pages",
+  "s": "Project Management",
+  "d": "Collaborative diagramming for flowcharts, org charts, and process maps — with AI-assisted diagram generation and real-time co-editing."
+ },
+ {
+  "t": "Jira (Free Plan)",
+  "u": "https://www.atlassian.com/software/jira/pricing",
+  "s": "Project Management",
+  "d": "The industry-standard agile project tracker — sprints, backlogs, and issue tracking, free for small teams and worth knowing before your first tech job."
  },
  {
   "t": "Ask McKinsey",
@@ -1858,12 +1588,6 @@
   "u": "https://www.caseatduke.org/",
   "s": "Entrepreneurship / Founder Essentials",
   "d": "Duke Fuqua's Center for the Advancement of Social Entrepreneurship, supporting social entrepreneurs and impact ventures."
- },
- {
-  "t": "PMI Infinity",
-  "u": "https://www.pmi.org/infinity",
-  "s": "Career Development / Learning Platforms",
-  "d": "PMI's AI personal assistant for project professionals, built to help with daily project management needs."
  },
  {
   "t": "Agentic AI Learning Path for Developer",
